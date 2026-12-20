@@ -15,7 +15,7 @@ def cell(kind, source):
 
 bootstrap = '''# 上傳 dist/market-emoji-colab.zip，或填入 GitHub 上的 ZIP 下載網址。
 # 例如：https://raw.githubusercontent.com/帳號/專案/main/dist/market-emoji-colab.zip
-# ZIP_URL 留白時會跳出上傳視窗。不需掛載 Google Drive。
+# ZIP_URL 留白時會跳出 ZIP 上傳視窗。
 ZIP_URL = ""
 
 from pathlib import Path
@@ -73,14 +73,14 @@ from market_emoji.ui import build_app, CSS
 if "demo" in globals():
     demo.close()
 
-# 每位使用者自行啟動自己的 Colab；遊戲不另設帳號密碼。
+# 在自己的 Colab 執行階段啟動遊戲介面。
 # API key 在 AI 頁籤輸入。
 demo = build_app()
 demo.queue(max_size=8, default_concurrency_limit=1).launch(
     share=True, inline=True,
     css=CSS, show_error=False, debug=False, run_history=False
 )
-print("遊戲已啟動，不需登入。此 Gradio 連結可由持有網址的人開啟；執行階段停止後失效。")
+print("遊戲已啟動，請使用下方介面或 Gradio 連結開始遊玩。")
 '''
 
 notebook = {
@@ -88,9 +88,9 @@ notebook = {
     "metadata": {"kernelspec": {"display_name": "Python 3", "name": "python3"}, "language_info": {"name": "python"}, "colab": {"name": "猜市場_Colab.ipynb"}},
     "cells": [
         cell("markdown", "# 🧩 猜市場 · 回顧 2026\n\n12 個月份、12 則事件，使用四格 Emoji 拼句回顧這一年。年度關卡不需 key；AI 時事會從候選新聞挑題，支援市場變動、產品發布、投資建設與事件動態。\n\n依序執行初始化與啟動，CPU 即可。AI 區使用自己的 Groq 或 Gemini key。程式、題庫、字典、句型與 prompts 都是獨立檔案，由執行 ZIP 載入。"),
-        cell("markdown", "## 1. 初始化\n\n從專案儲存庫下載 `dist/market-emoji-colab.zip`，執行此格後上傳。也可以在 `ZIP_URL` 填入 ZIP 的 HTTPS 直接下載網址。留白則使用手動上傳。不需掛載 Google Drive。"),
+        cell("markdown", "## 1. 初始化\n\n從專案儲存庫下載 `dist/market-emoji-colab.zip`，執行此格後上傳。也可以在 `ZIP_URL` 填入 ZIP 的 HTTPS 直接下載網址。留白則使用手動上傳。"),
         cell("code", bootstrap),
-        cell("markdown", "## 2. 啟動遊戲\n\n執行後直接進入遊戲，不需設定帳號密碼。若內嵌介面無法顯示，開啟輸出的 Gradio 連結。沒有 API key 也能玩年度關卡；使用 AI 時再填自己的 key。\n\n此臨時分享連結沒有登入限制，持有網址的人都能開啟。分享作品請提供 notebook，讓各自啟動自己的執行階段。AI key 不會寫入檔案，出題後清空欄位。更新版本時請重新啟動執行階段再初始化，避免保留舊模組。"),
+        cell("markdown", "## 2. 啟動遊戲\n\n執行此格後，即可在下方介面開始遊戲。若內嵌介面無法顯示，開啟輸出的 Gradio 連結。沒有 API key 也能玩年度關卡；使用 AI 時再填自己的 key。\n\nGradio 連結供本次遊玩使用，持有網址的人皆可開啟，執行階段停止後即失效。分享作品請提供 notebook，讓各自啟動自己的執行階段。AI key 不會寫入檔案，出題後清空欄位。若要載入另一份執行 ZIP，請先重新啟動執行階段，再執行初始化。"),
         cell("code", launch),
         cell("markdown", "## 3. 結束\n\n玩完可執行下一格關閉介面，再從 Colab 選單中斷並刪除執行階段。分享作品時請分享 notebook，不要分享暫時的 Gradio 網址。"),
         cell("code", 'if "demo" in globals():\n    demo.close()\nprint("遊戲已關閉。")\n')
