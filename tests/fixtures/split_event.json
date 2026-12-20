@@ -1,0 +1,17 @@
+[
+  {
+    "id": "nvidia-split-2024",
+    "title": "歷史關卡 01：一張變好多張？",
+    "date": "2024-05-22",
+    "connectors": ["宣布", "，使", "變為"],
+    "fields": [
+      {"id": "subject", "emoji": "🟩⬛🇳", "level": "entity", "options": ["輝達（NVIDIA）", "蘋果（Apple）", "特斯拉（Tesla）", "亞馬遜（Amazon）"], "answer": "輝達（NVIDIA）", "explanation": "綠色和黑色取自品牌配色；🇳 是區域指示字元 N，借用 NVIDIA 的首字母，部分裝置會顯示成方框。這是本遊戲的聯想寫法，不是官方標誌。"},
+      {"id": "event", "emoji": "1️⃣✂️🔟", "level": "event", "options": ["一股拆成十股", "十股合併成一股", "每股發放一元股息", "回購一成股份"], "answer": "一股拆成十股", "explanation": "一、剪開、十，表示 1 拆 10 的股票分割。"},
+      {"id": "target", "emoji": "👥🧾🔢", "level": "target", "options": ["股東持有的股數", "公司的工廠數量", "公司員工人數", "股東的持股比例"], "answer": "股東持有的股數", "explanation": "人群代表股東，憑證與數字代表持有股份的張數／股數。"},
+      {"id": "result", "emoji": "✖️🔟", "level": "result", "options": ["原來的十倍", "原來的十分之一", "與原來相同", "零"], "answer": "原來的十倍", "explanation": "乘號與十表示股數變成原來的十倍，不代表持股總價值憑空增加十倍。"}
+    ],
+    "hints": ["這是一家以 GPU 聞名的公司；主體使用品牌配色與首字母。", "事件發生在 2024 年。把一個大蛋糕切成十片，不會讓蛋糕總量增加。"],
+    "background": "輝達於 2024 年 5 月 22 日公布 1 拆 10 的股票分割，6 月 7 日收盤後配發新增股份，6 月 10 日起以分割後基礎交易。每一股另獲九股，因此股數成為原來十倍；持股比例不因分割本身改變，也不能將股數增加解讀成投資價值增加。",
+    "source": {"title": "NVIDIA Announces Financial Results for First Quarter Fiscal 2025", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025", "date": "2024-05-22"}
+  }
+]

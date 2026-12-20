@@ -1,0 +1,10 @@
+{
+  "models": {"Groq": "openai/gpt-oss-120b", "Gemini": "gemini-3.5-flash-lite"},
+  "timeout_seconds": 90,
+  "news_limit": 8,
+  "candidate_limit": 5,
+  "news_max_age_days": 14,
+  "feeds": [
+    {"name": "Google 新聞・台灣財經", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"}
+  ]
+}

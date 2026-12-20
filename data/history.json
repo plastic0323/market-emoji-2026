@@ -1,0 +1,974 @@
+[
+  {
+    "id": "review-2026-01",
+    "title": "01｜1 月：六位搭檔的新舞台",
+    "date": "2026-01-05",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，採用"
+    ],
+    "fields": [
+      {
+        "answer": "黃仁勳",
+        "emoji": "🟨🧑🎖️",
+        "options": [
+          "黃仁勳",
+          "蘇姿丰",
+          "馬斯克",
+          "庫克"
+        ],
+        "explanation": "黃、人、勳章：用拆字諧音提示黃仁勳。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "在 CES 發表",
+        "emoji": "🎤💡📺",
+        "options": [
+          "在 CES 發表",
+          "在法院作證",
+          "在球場比賽",
+          "在餐廳掌廚"
+        ],
+        "explanation": "麥克風與消費電子產品代表在 CES 科技展發表。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "新一代 AI 運算平台",
+        "emoji": "🆕🤖🖥️",
+        "options": [
+          "新一代 AI 運算平台",
+          "新一代電動車",
+          "全新訂餐平台",
+          "新款遊戲手把"
+        ],
+        "explanation": "新、人工智慧與電腦，對應 AI 運算平台。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "六款晶片協同設計",
+        "emoji": "6️⃣💾🤝",
+        "options": [
+          "六款晶片協同設計",
+          "單一晶片獨立運作",
+          "三款電池串聯",
+          "十座水壩供電"
+        ],
+        "explanation": "六、晶片與握手表示六款晶片共同設計。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "主體是常穿皮衣的科技業人物。第一格用姓名諧音。",
+      "這是一月的消費電子展消息，最後一格的數字是晶片種類數。"
+    ],
+    "background": "2026 年 1 月 5 日，黃仁勳在 CES 展示 NVIDIA Rubin 平台。官方介紹以六款晶片協同設計構成新一代 AI 運算平台。本題問的是發布內容與設計特色，沒有假設股價因此上漲。",
+    "source": {
+      "title": "NVIDIA Rubin Platform, Open Models, Autonomous Driving: NVIDIA Presents Blueprint for the Future at CES",
+      "url": "https://blogs.nvidia.com/blog/2026-ces-special-presentation/",
+      "date": "2026-01-05"
+    }
+  },
+  {
+    "id": "review-2026-02",
+    "title": "02｜2 月：旁邊的人看不到",
+    "date": "2026-02-25",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，特色是"
+    ],
+    "fields": [
+      {
+        "answer": "三星",
+        "emoji": "⭐️⭐️⭐️",
+        "options": [
+          "三星",
+          "蘋果",
+          "索尼",
+          "小米"
+        ],
+        "explanation": "三顆星直接拆讀品牌名稱三星。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "推出",
+        "emoji": "📦🚀",
+        "options": [
+          "推出",
+          "召回",
+          "停產",
+          "拆解"
+        ],
+        "explanation": "包裹與起飛表示推出新產品。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "新款旗艦智慧型手機",
+        "emoji": "📱👑🆕",
+        "options": [
+          "新款旗艦智慧型手機",
+          "入門款筆記型電腦",
+          "新款智慧冰箱",
+          "無線遊戲手把"
+        ],
+        "explanation": "手機、皇冠與新標記代表新款旗艦手機。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "內建防窺顯示",
+        "emoji": "👀🚫📱",
+        "options": [
+          "內建防窺顯示",
+          "內建摺疊鉸鏈",
+          "搭配外接鍵盤",
+          "使用電子紙螢幕"
+        ],
+        "explanation": "眼睛被阻擋，表示防止旁人窺看螢幕。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "品牌來自韓國，名字可以用三個相同圖案表達。",
+      "本題特色屬於當次發表的 Ultra 機型，不代表整個系列都有。"
+    ],
+    "background": "三星於 2026 年 2 月 25 日發表 Galaxy S26 系列，其中 Galaxy S26 Ultra 搭載內建 Privacy Display。本題的旗艦手機特指 Ultra，不能把該功能推廣到系列全部機型。",
+    "source": {
+      "title": "Samsung Unveils Galaxy S26 Series: The Most Intuitive Galaxy AI Phone Yet",
+      "url": "https://www.samsungmobilepress.com/articles/samsung-unveils-galaxy-s26-series-intuitive-galaxy-ai",
+      "date": "2026-02-26"
+    }
+  },
+  {
+    "id": "review-2026-03",
+    "title": "03｜3 月：背包裡的新選擇",
+    "date": "2026-03-04",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，美國起價為"
+    ],
+    "fields": [
+      {
+        "answer": "蘋果",
+        "emoji": "🍎",
+        "options": [
+          "蘋果",
+          "三星",
+          "聯想",
+          "華碩"
+        ],
+        "explanation": "水果圖像借用蘋果公司的名稱。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "發表",
+        "emoji": "🎤🆕",
+        "options": [
+          "發表",
+          "召回",
+          "停止銷售",
+          "銷毀"
+        ],
+        "explanation": "麥克風與新標記表示公開發表。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "入門款筆記型電腦",
+        "emoji": "🎒💻",
+        "options": [
+          "入門款筆記型電腦",
+          "高階攝影機",
+          "智慧型手錶",
+          "桌上型遊戲機"
+        ],
+        "explanation": "背包與筆電表示較容易入手、便於攜帶的筆電；入門定位由價格線索輔助。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "599 美元",
+        "emoji": "🇺🇸💵5️⃣9️⃣9️⃣",
+        "options": [
+          "599 美元",
+          "599 台幣",
+          "999 美元",
+          "599 日圓"
+        ],
+        "explanation": "美國國旗、鈔票與數字表示 599 美元。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "這款電腦名叫 MacBook Neo，主打入門價位。",
+      "價格請辨識幣別；這裡問美國市場的公布起價。"
+    ],
+    "background": "蘋果於 2026 年 3 月 4 日發表 MacBook Neo，公告美國起價為 599 美元。本題記錄發布時的價格，不代表現在的售價或其他地區的定價。",
+    "source": {
+      "title": "Say hello to MacBook Neo",
+      "url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+      "date": "2026-03-04"
+    }
+  },
+  {
+    "id": "review-2026-04",
+    "title": "04｜4 月：購物車牽起 AI 夥伴",
+    "date": "2026-04-20",
+    "template_id": "investment",
+    "labels": [
+      "主體",
+      "行動",
+      "投資或建設對象",
+      "規模或地點"
+    ],
+    "connectors": [
+      "",
+      "，對象是",
+      "，當次金額為"
+    ],
+    "fields": [
+      {
+        "answer": "亞馬遜",
+        "emoji": "🛒📦A→Z",
+        "options": [
+          "亞馬遜",
+          "蘋果",
+          "三星",
+          "台積電"
+        ],
+        "explanation": "購物車、包裹與 A 到 Z 的品牌聯想表示 Amazon。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "宣布追加投資",
+        "emoji": "📣➕💰",
+        "options": [
+          "宣布追加投資",
+          "宣布出售持股",
+          "宣布停止合作",
+          "宣布關閉商店"
+        ],
+        "explanation": "公告、加號與資金表示追加投資。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "Anthropic",
+        "emoji": "🐜🤖",
+        "options": [
+          "Anthropic",
+          "OpenAI",
+          "NVIDIA",
+          "Samsung"
+        ],
+        "explanation": "螞蟻 ANT 借用 Anthropic 名稱開頭，再加 AI 機器人；屬遊戲聯想，不是公司標誌。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "50 億美元",
+        "emoji": "🇺🇸💰5️⃣0️⃣🏦",
+        "options": [
+          "50 億美元",
+          "5 億美元",
+          "50 億日圓",
+          "500 億美元"
+        ],
+        "explanation": "美國、金錢和 50 表示 50 億美元；單位由選項與提示協助。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "主體是兼營電商與雲端的大型企業，合作對象開發 Claude。",
+      "問的是當次宣布投入的 5 billion 美元，不含有條件的未來追加金額。"
+    ],
+    "background": "亞馬遜於 2026 年 4 月 20 日宣布擴大與 Anthropic 的合作，當次投資 50 億美元，另有最多 200 億美元的未來投資安排並附商業里程碑條件。本題只問當次 50 億美元，不把有條件金額當成已全數投入。",
+    "source": {
+      "title": "Amazon and Anthropic expand strategic collaboration",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-invests-additional-5-billion-anthropic-ai",
+      "date": "2026-04-20"
+    }
+  },
+  {
+    "id": "review-2026-05",
+    "title": "05｜5 月：雙子登上開發者舞台",
+    "date": "2026-05-19",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，發布場合是"
+    ],
+    "fields": [
+      {
+        "answer": "Google",
+        "emoji": "🔵🔴🟡🟢G",
+        "options": [
+          "Google",
+          "Microsoft",
+          "Apple",
+          "Amazon"
+        ],
+        "explanation": "品牌常見的四色與首字母 G 指向 Google。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "推出",
+        "emoji": "📦🚀",
+        "options": [
+          "推出",
+          "停用",
+          "召回",
+          "出售"
+        ],
+        "explanation": "打包後起飛，表示推出。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "新一代 Gemini AI 模型",
+        "emoji": "♊🤖🆕",
+        "options": [
+          "新一代 Gemini AI 模型",
+          "新款電動車",
+          "新型攝影機",
+          "新款遊戲主機"
+        ],
+        "explanation": "雙子座對應 Gemini，機器人代表 AI。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "I/O 開發者大會",
+        "emoji": "💻👥🎤",
+        "options": [
+          "I/O 開發者大會",
+          "世界盃足球賽",
+          "汽車展",
+          "音樂頒獎典禮"
+        ],
+        "explanation": "電腦、聚會與演講代表開發者大會。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "這家公司常用紅黃藍綠四色，AI 模型名字來自雙子。",
+      "這是五月舉行的年度開發者活動。"
+    ],
+    "background": "Google 在 2026 年 5 月 19 日 I/O 發表 Gemini 3.5 系列等 AI 更新。本題聚焦發布者、模型類別與發布場合，不要求玩家背版本號。",
+    "source": {
+      "title": "All the news from the Google I/O 2026 Developer keynote",
+      "url": "https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/",
+      "date": "2026-05-19"
+    }
+  },
+  {
+    "id": "review-2026-06",
+    "title": "06｜6 月：會看畫面的助理",
+    "date": "2026-06-08",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，新增能力包括"
+    ],
+    "fields": [
+      {
+        "answer": "蘋果",
+        "emoji": "🍎",
+        "options": [
+          "蘋果",
+          "三星",
+          "索尼",
+          "任天堂"
+        ],
+        "explanation": "蘋果圖像對應公司名稱。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "介紹升級版",
+        "emoji": "🎤⬆️🆕",
+        "options": [
+          "介紹升級版",
+          "全面停用",
+          "宣布出售",
+          "召回硬體"
+        ],
+        "explanation": "介紹、新版與向上箭頭表示升級。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "Siri AI 助理",
+        "emoji": "🗣️🤖📱",
+        "options": [
+          "Siri AI 助理",
+          "手機相機鏡頭",
+          "遊戲手把",
+          "影音訂閱價格"
+        ],
+        "explanation": "能對話的機器人與手機，表示手機 AI 助理；結合主體辨識 Siri。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "理解螢幕上的內容",
+        "emoji": "👀📱🧠",
+        "options": [
+          "理解螢幕上的內容",
+          "生成背景音樂",
+          "辨識環境聲音",
+          "自動整理行事曆"
+        ],
+        "explanation": "眼睛、螢幕與大腦表示看懂畫面內容。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "這位助理早已在 iPhone 上出現，這次是能力更新。",
+      "公布不等於所有使用者當天就能使用，當時先開放開發者測試。"
+    ],
+    "background": "蘋果於 2026 年 6 月 8 日介紹 Siri AI，包含螢幕感知與個人情境理解等能力。公告當天開放開發者測試，使用者 beta 安排在稍後；本題描述發表內容，不宣稱當日已全面推出。",
+    "source": {
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "date": "2026-06-08"
+    }
+  },
+  {
+    "id": "review-2026-07",
+    "title": "07｜7 月：財報登上新高峰",
+    "date": "2026-07-30",
+    "template_id": "market",
+    "labels": [
+      "主體",
+      "事件",
+      "影響對象",
+      "結果"
+    ],
+    "connectors": [
+      "",
+      "，其中",
+      "呈現"
+    ],
+    "fields": [
+      {
+        "answer": "三星電子",
+        "emoji": "⭐️⭐️⭐️💻",
+        "options": [
+          "三星電子",
+          "蘋果",
+          "台積電",
+          "英特爾"
+        ],
+        "explanation": "三顆星與電子產品表示三星電子。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "公布第二季財報",
+        "emoji": "📣2️⃣📋💰",
+        "options": [
+          "公布第二季財報",
+          "公布第四季財報",
+          "召回手機",
+          "宣布拆股"
+        ],
+        "explanation": "公告、二與財務報表表示第二季財報。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "營業利益",
+        "emoji": "🏢💰➖🧾",
+        "options": [
+          "營業利益",
+          "員工人數",
+          "公司成立年份",
+          "工廠樓層數"
+        ],
+        "explanation": "企業收入扣除營業成本費用，示意營業利益。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "創下季度新高",
+        "emoji": "🏆📈🆕",
+        "options": [
+          "創下季度新高",
+          "創下季度新低",
+          "完全歸零",
+          "連續持平"
+        ],
+        "explanation": "獎盃、上升和新標記表示創新高。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "主體名字可以拆成三顆星。",
+      "公告是在七月，但報告的是截至六月底的第二季成績。"
+    ],
+    "background": "三星於 2026 年 7 月 30 日公布第二季財報，營收與營業利益均創季度新高。這一關按公告日放在七月，並非把第二季當成七月；也不把營業利益與股價混為一談。",
+    "source": {
+      "title": "Samsung Electronics Announces Second Quarter 2026 Results",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+      "date": "2026-07-30"
+    }
+  },
+  {
+    "id": "review-2026-08",
+    "title": "08｜8 月：口袋裡的雙子搭檔",
+    "date": "2026-08-12",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，搭載"
+    ],
+    "fields": [
+      {
+        "answer": "Google",
+        "emoji": "🔵🔴🟡🟢G",
+        "options": [
+          "Google",
+          "Apple",
+          "Samsung",
+          "Sony"
+        ],
+        "explanation": "品牌四色加 G 是 Google 的聯想。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "發表",
+        "emoji": "🎤🆕",
+        "options": [
+          "發表",
+          "停產",
+          "收購",
+          "拆股"
+        ],
+        "explanation": "公開介紹新產品。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "Pixel 11 手機系列",
+        "emoji": "📱1️⃣1️⃣",
+        "options": [
+          "Pixel 11 手機系列",
+          "Pixel 8 手機系列",
+          "Pixel 9 手機系列",
+          "Pixel 10 手機系列"
+        ],
+        "explanation": "手機與 11 指向第十一代 Pixel；品牌由第一格補充。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "Tensor G6 晶片",
+        "emoji": "💾G6",
+        "options": [
+          "Tensor G6 晶片",
+          "Tensor G3 晶片",
+          "Tensor G4 晶片",
+          "Tensor G5 晶片"
+        ],
+        "explanation": "晶片圖示與 G6 是型號線索，允許少量字母與數字。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "這是搜尋與 AI 大廠自己設計的手機。",
+      "這題的數字是產品世代，不是價格或發表日期。"
+    ],
+    "background": "Google 於 2026 年 8 月 12 日發表 Pixel 11、Pixel 11 Pro 與 Pixel 11 Pro XL，使用 Tensor G6 晶片。本題只記錄公布的機型與晶片，不延伸為未經核對的銷量或股價結果。",
+    "source": {
+      "title": "The Pixel 11 series: Your most personal Pixel yet",
+      "url": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
+      "date": "2026-08-12"
+    }
+  },
+  {
+    "id": "review-2026-09",
+    "title": "09｜9 月：手機也會翻書",
+    "date": "2026-09-09",
+    "template_id": "release",
+    "labels": [
+      "主體",
+      "行動",
+      "發布內容",
+      "特色或時間"
+    ],
+    "connectors": [
+      "",
+      "",
+      "，採用"
+    ],
+    "fields": [
+      {
+        "answer": "蘋果",
+        "emoji": "🍎",
+        "options": [
+          "蘋果",
+          "三星",
+          "索尼",
+          "小米"
+        ],
+        "explanation": "水果表示公司名稱。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "發表",
+        "emoji": "🎤🆕",
+        "options": [
+          "發表",
+          "停止銷售",
+          "拆分股票",
+          "出售部門"
+        ],
+        "explanation": "麥克風與新標記表示發表。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "首款摺疊 iPhone",
+        "emoji": "1️⃣📱📖",
+        "options": [
+          "首款摺疊 iPhone",
+          "首款電動汽車",
+          "首款智慧冰箱",
+          "首款遊戲手把"
+        ],
+        "explanation": "一、手機與翻開的書表示首款可像書一樣展開的手機。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "內外雙螢幕設計",
+        "emoji": "📱↔️📱",
+        "options": [
+          "內外雙螢幕設計",
+          "單面電子紙設計",
+          "完全無螢幕設計",
+          "外接投影幕設計"
+        ],
+        "explanation": "兩個螢幕與切換箭頭表示開合時使用內外顯示器。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "新機名稱是 iPhone Duo；它的形態和過去直板手機不同。",
+      "第三格的書不是閱讀軟體，而是在暗示開合方式。"
+    ],
+    "background": "蘋果於 2026 年 9 月 9 日發表 iPhone Duo，官方稱其為首款摺疊 iPhone，具備內外兩個顯示器。本題依發表日期編排，不把發表日等同上市日。",
+    "source": {
+      "title": "Apple unveils iPhone Duo",
+      "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "date": "2026-09-09"
+    }
+  },
+  {
+    "id": "review-2026-10",
+    "title": "10｜10 月：晶圓廠的季度成績單",
+    "date": "2026-10-15",
+    "template_id": "market",
+    "labels": [
+      "主體",
+      "事件",
+      "影響對象",
+      "結果"
+    ],
+    "connectors": [
+      "",
+      "，其中",
+      "相比去年同期"
+    ],
+    "fields": [
+      {
+        "answer": "台積電",
+        "emoji": "🇹🇼💾🏭",
+        "options": [
+          "台積電",
+          "三星電子",
+          "英特爾",
+          "輝達"
+        ],
+        "explanation": "台灣、晶片與工廠，搭配選項辨識台灣晶圓代工公司台積電。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "公布第三季財報",
+        "emoji": "📣3️⃣📋",
+        "options": [
+          "公布第三季財報",
+          "公布第一季財報",
+          "宣布停止生產",
+          "宣布一股拆十股"
+        ],
+        "explanation": "三與報表表示第三季財報。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "以新台幣計算的營收",
+        "emoji": "🇹🇼💰📥",
+        "options": [
+          "以新台幣計算的營收",
+          "以美元計算的股價",
+          "以日圓計算的成本",
+          "員工人數"
+        ],
+        "explanation": "台灣、金錢流入表示新台幣營收。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "增加",
+        "emoji": "📈⬆️",
+        "options": [
+          "增加",
+          "減少",
+          "持平",
+          "歸零"
+        ],
+        "explanation": "上升的線圖與箭頭表示增加。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "主體是台灣知名晶圓代工公司，第一格不是所有半導體公司的通用唯一代號。",
+      "比較基準是去年同期；幣別會影響成長率，所以題目特別標明新台幣。"
+    ],
+    "background": "台積電於 2026 年 10 月 15 日公布第三季財報，新台幣合併營收較去年同期增加。題目只問方向，沒有要求背成長率，也沒有從營收推測股票價格。",
+    "source": {
+      "title": "TSMC Reports Third Quarter EPS of NT$29.43",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "review-2026-11",
+    "title": "11｜11 月：小螞蟻走進交易所",
+    "date": "2026-11-19",
+    "template_id": "activity",
+    "labels": [
+      "主體",
+      "行動",
+      "相關對象",
+      "細節或時間"
+    ],
+    "connectors": [
+      "的",
+      "，地點在",
+      "，交易代號是"
+    ],
+    "fields": [
+      {
+        "answer": "Anthropic",
+        "emoji": "🐜🤖",
+        "options": [
+          "Anthropic",
+          "OpenAI",
+          "Google",
+          "NVIDIA"
+        ],
+        "explanation": "螞蟻 ANT 借用 Anthropic 字首，搭配 AI 機器人作聯想。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "股票開始交易",
+        "emoji": "🔔📈🤝",
+        "options": [
+          "股票開始交易",
+          "產品停止服務",
+          "工廠開始拆除",
+          "公司更換商標"
+        ],
+        "explanation": "開市鐘、股票圖與交易表示股票開始交易，不代表股價一定上漲。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "Nasdaq",
+        "emoji": "🇺🇸🏦N",
+        "options": [
+          "Nasdaq",
+          "台灣證交所",
+          "東京證交所",
+          "香港交易所"
+        ],
+        "explanation": "美國金融場所與 N 表示 Nasdaq；不是銀行存款產品。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "ANT",
+        "emoji": "🐜",
+        "options": [
+          "ANT",
+          "CAT",
+          "DOG",
+          "FOX"
+        ],
+        "explanation": "螞蟻的英文是 ant，對應股票代號 ANT。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "這家公司開發 Claude；第一格借用字首的英文聯想。",
+      "最後一格不是猜動物本身，而是把動物英文轉成交易代號。"
+    ],
+    "background": "依 Anthropic 2026 年 11 月 20 日的完成上市公告，其 A 類普通股於 11 月 19 日在 Nasdaq Global Select Market 開始交易，代號 ANT。本題以開始交易的事件日編排，來源發布日在翌日。",
+    "source": {
+      "title": "Anthropic announces closing of initial public offering",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "id": "review-2026-12",
+    "title": "12｜12 月：小電腦的新產線",
+    "date": "2026-12-15",
+    "template_id": "investment",
+    "labels": [
+      "主體",
+      "行動",
+      "投資或建設對象",
+      "規模或地點"
+    ],
+    "connectors": [
+      "",
+      "，產品是",
+      "，地點在"
+    ],
+    "fields": [
+      {
+        "answer": "蘋果",
+        "emoji": "🍎",
+        "options": [
+          "蘋果",
+          "三星",
+          "聯想",
+          "索尼"
+        ],
+        "explanation": "水果借用公司名稱。",
+        "id": "subject",
+        "level": "entity"
+      },
+      {
+        "answer": "開始最終組裝並出貨",
+        "emoji": "🏭🔧📦🚚",
+        "options": [
+          "開始最終組裝並出貨",
+          "宣布停止生產",
+          "召回所有產品",
+          "只發布概念設計"
+        ],
+        "explanation": "工廠組裝、包裝與貨車表示已開始組裝並出貨。",
+        "id": "event",
+        "level": "event"
+      },
+      {
+        "answer": "Mac mini 小型桌上型電腦",
+        "emoji": "🖥️🤏",
+        "options": [
+          "Mac mini 小型桌上型電腦",
+          "iPhone 智慧型手機",
+          "AirPods 無線耳機",
+          "Apple Watch 智慧手錶"
+        ],
+        "explanation": "桌機與小的手勢指向小型桌上型電腦 Mac mini。",
+        "id": "target",
+        "level": "target"
+      },
+      {
+        "answer": "美國休士頓",
+        "emoji": "🇺🇸🚀🏙️",
+        "options": [
+          "美國休士頓",
+          "日本東京",
+          "台灣新竹",
+          "韓國首爾"
+        ],
+        "explanation": "美國與太空城意象提示休士頓；火箭是地點聯想，不是該工廠製造火箭。",
+        "id": "result",
+        "level": "result"
+      }
+    ],
+    "hints": [
+      "產品是小型桌機，地點常與太空任務聯想在一起。",
+      "問的是十二月已開始出貨的進展，不是較早的建廠預告。"
+    ],
+    "background": "蘋果於 2026 年 12 月 15 日宣布，休士頓設施已開始出貨當地最終組裝的 Mac mini。官方也說明零件來自世界各地，因此不能把最終組裝地解讀成全部零件都在美國製造。",
+    "source": {
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "date": "2026-12-15"
+    }
+  }
+]
