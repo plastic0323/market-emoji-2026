@@ -1,5 +1,4 @@
 # 猜市場 · 回顧 2026
-[▶ 在 Colab 開始遊戲](https://colab.research.google.com/github/plastic0323/market-emoji-2026/blob/main/猜市場_Colab.ipynb)
 
 用四格 Emoji 猜一則新聞：逐格選擇文字答案，拼出完整事件，揭曉符號讀法與新聞背景。
 
@@ -18,9 +17,10 @@ GitHub 負責保存程式、題庫與下載檔案；遊戲在使用者自己的 
 
 1. 下載 [猜市場_Colab.ipynb](猜市場_Colab.ipynb) 與 [market-emoji-colab.zip](dist/market-emoji-colab.zip)。GitHub 檔案頁可使用 **Download raw file** 下載。
 2. 在 [Google Colab](https://colab.research.google.com/) 上傳並開啟 notebook，使用 CPU 執行階段即可。
-3. 執行「初始化」，選取下載的 `market-emoji-colab.zip`。程式會解壓並安裝依賴，不需掛載 Google Drive。
-4. 執行「啟動遊戲」，直接進入介面，不需帳號密碼。若內嵌介面沒有顯示，可開啟輸出的 Gradio 連結。
-5. 直接玩年度關卡；想玩 AI 時事時，再選擇供應商並輸入自己的 key。
+3. (快速跳轉：[▶ 在 Colab 開始遊戲](https://colab.research.google.com/github/plastic0323/market-emoji-2026/blob/main/猜市場_Colab.ipynb))
+4. 執行「初始化」，選取下載的 `market-emoji-colab.zip`。程式會解壓並安裝依賴，不需掛載 Google Drive。
+5. 執行「啟動遊戲」，直接進入介面，不需帳號密碼。若內嵌介面沒有顯示，可開啟輸出的 Gradio 連結。
+6. 直接玩年度關卡；想玩 AI 時事時，再選擇供應商並輸入自己的 key。
 
 `ZIP_URL` 可以填入 ZIP 的 HTTPS 直接下載網址，省去手動上傳；設定方式見 [發布教程](GITHUB_GUIDE.md)。執行包內包含程式、資料、提示檔與說明，不含虛擬環境或開發測試工具。
 
