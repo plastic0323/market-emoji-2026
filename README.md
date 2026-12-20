@@ -1,4 +1,5 @@
 # 猜市場 · 回顧 2026
+[▶ 在 Colab 開始遊戲](https://colab.research.google.com/github/plastic0323/market-emoji-2026/blob/main/猜市場_Colab.ipynb)
 
 用四格 Emoji 猜一則新聞：逐格選擇文字答案，拼出完整事件，揭曉符號讀法與新聞背景。
 
